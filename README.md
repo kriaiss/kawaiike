@@ -41,6 +41,6 @@ kawaiike is a minimalist power management injection plugin for ktools. it replac
 
 ### final thoughts
 
-this plugin is so microscopic i straight up named it a 'kawaii' utility just because of how cute and tiny the code is. had nowhere else to put it though, so here is a 40 lines readme for a pocket-sized script. deal with it lol.
+this plugin is so microscopic i straight up named it a "kawaii" utility just because of how cute and tiny the code is. had nowhere else to put it though, so here is a 40 lines readme for a pocket-sized script. deal with it lol.
 
 by kriaiss.
