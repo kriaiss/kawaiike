@@ -25,9 +25,9 @@ kawaiike is a minimalist power management injection plugin for ktools. it replac
 
 ### features
 
-* **zero memory overhead**: runs entirely inside the ktools lifecycle. no independent running daemons.
-* **darwin native**: traps the system power state using the native `/usr/bin/caffeinate` binary.
-* **leak-proof**: automatic process-tree cleanup on hot-reload to prevent orphan background instances.
+* zero memory overhead: runs entirely inside the ktools lifecycle. no independent running daemons.
+* darwin native: traps the system power state using the native `/usr/bin/caffeinate` binary.
+* leak-proof: automatic process-tree cleanup on hot-reload to prevent orphan background instances.
 
 ⠀
 
