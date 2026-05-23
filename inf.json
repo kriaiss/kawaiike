@@ -1,0 +1,9 @@
+{
+  "name": "kawaiike",
+  "author": "kriaiss",
+  "version": "1.0.0",
+  "description": "utility that prevents your computer from falling asleep",
+  "dependencies": [
+    "pyqt6"
+  ]
+}
