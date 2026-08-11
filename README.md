@@ -9,8 +9,7 @@
     </pre>
 </div>
 <p align="center">
-    zero-bloat macos anti-sleep utility wrapper for ktools.
-    stay awake. no background electron trash. stay on style.
+    Anti-sleep utility wrapper for ktools.
 </p>
 <p align="center">
     <img src="https://img.shields.io/badge/python-3.12+-blue?style=flat-square" alt="Python">
@@ -19,28 +18,27 @@
 
 ⠀
 
-# what is this?
+## What is kawaiike?
 
-kawaiike is a minimalist power management injection plugin for ktools. it replaces bloated 50MB standalone menu bar apps with a clean, native 40-line python script that hooks directly into darwin's subsystem to prevent ur mac from going to sleep during long compiles, rendering, or audio exports.
+`kawaiike` is a very simple power management plugin for `ktools`. It runs a native Python script that hooks into Darwin's subsystem to prevent your Mac from going to sleep.
 
-### features
-
-* zero memory overhead: runs entirely inside the ktools lifecycle. no independent running daemons.
-* darwin native: traps the system power state using the native `/usr/bin/caffeinate` binary.
-* leak-proof: automatic process-tree cleanup on hot-reload to prevent orphan background instances.
-
-⠀
-
-# how to use
-
-* click the ktools menu bar icon.
-* hit **kawaiike inactive** -> it transforms into **kawaiike active** and fires a system toast.
-* ur display can turn off safely, but the system core will stay awake until u toggle it back off.
+### Core Features
+* **Low Overhead**: Runs inside the `ktools` lifecycle rather than as an independent daemon.
+* **Darwin Native**: Traps the system power state using the native `/usr/bin/caffeinate` binary.
+* **Leak-Proof**: Cleans up the process tree on hot-reload to prevent background instances from surviving. If the process is "high" and refuses to die, it gets a `SIGKILL`.
 
 ⠀
 
-### final thoughts
+## How to Use (For Users)
 
-this plugin is so microscopic i straight up named it a "kawaii" utility just because of how cute and tiny the code is. had nowhere else to put it though, so here is a 40 lines readme for a pocket-sized script. deal with it lol.
+1. Download the `kawaiike` `.zip` archive from the Releases page.
+2. Open the **ktools Plugin Manager** from your menu bar and click **import plugins** to install it.
+3. The plugin registers a single menu action. Click **kawaiike inactive**.
+4. It instantly transforms into **kawaiike active** and fires a `ktoast` notification letting you know the system will stay awake.
+5. Your display can turn off normally, but the system core will stay awake until you toggle the plugin off.
+
+⠀
+
+> P.S. That's literally it. There's no developer API or complex Qt wizardry here. It just runs `caffeinate`. Enjoy!
 
 by kriaiss.
