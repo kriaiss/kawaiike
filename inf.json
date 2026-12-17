@@ -1,9 +1,15 @@
 {
   "name": "kawaiike",
   "author": "kriaiss",
-  "version": "1.0.1",
-  "description": "utility that prevents your computer from falling asleep",
-  "dependencies": [
-    "pyqt6"
-  ]
+  "version": "1.0.2",
+  "ktools_version": "2.0.0",
+  "description": "keeps your mac awake on demand from the menu bar",
+  "readme": "one-click anti-sleep toggle in the menu bar to keep your mac awake (may work unstably due to macos limitations).\n\n**highlights:**\n- **sleep prevention**: blocks display sleep, idle sleep, and system sleep while active\n- **menu bar toggle**: switch between `kawaiike inactive` and `kawaiike active` with status notifications\n\n**requires:** none · **dependencies:** none",
+  "preview": "kawaiike_dark.png",
+  "screenshots": [
+    "kawaiike_dark.png",
+    "kawaiike_light.png"
+  ],
+  "dependencies": [],
+  "preserve": []
 }
